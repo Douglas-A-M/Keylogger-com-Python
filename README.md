@@ -1,2 +1,3 @@
 # Keylogger-com-Python
  Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger
+Gostei bastante dessa atividade pois tive a oportunidade de utilizar outra ferramenta que tenho buscado me aprimorar desde que decidi entrar no mundo da tecnologia que era o Python. Ao decorrer dessa atividade pude perceber que a nível de perigo de vazamento de dados estamos suscetíveis a ficarmos expostos a mínimas coisas, que um simples clique numa mensagem ou até mesmo um arquivo de instalação pode comprometer nossos dados nossas maquinas nossa segurança ao utilizarmos nossos aparelhos sejam telefones a computadores. Daí a importância de se proteger e reforçar sempre os mecanismos de segurança e de defesas de nossos aparelhos eletrônicos.
